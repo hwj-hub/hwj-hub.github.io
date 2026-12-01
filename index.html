@@ -121,7 +121,7 @@ footer{margin:30px 0 40px;color:var(--sub);font-size:13px;text-align:center}
 (function () {
   /* 광고 — 맨 위 320×50 하나. 단위 ID 를 아직 안 넣었으면 점선 자리만 그리고 요청은 보내지 않는다.
      다른 페이지의 아이프레임 안에서는 부르지 않는다(애드핏 운영정책) */
-  var unit = { id: 'DAN-XXXXXXXXXXXXXXXX', w: 320, h: 50 };
+  var unit = { id: 'DAN-YgZ9OkuObRMsr5BZ', w: 320, h: 50 };
   var box = document.getElementById('ad-top');
   if (window.top !== window.self) { box.classList.add('ad-none'); return; }
   if (/XXXX/.test(unit.id)) { box.innerHTML = '<div class="ad-ph">광고 320 × 50</div>'; return; }
